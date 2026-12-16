@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.log
+*.dump
+*.backup
+*.pem
+*.key
+/vendor/
+/database/*.pdf

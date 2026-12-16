@@ -1,0 +1,188 @@
+@font-face {
+    font-family: "PT Sans";
+    src: url("fonts/PT_Sans-Web-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "PT Sans";
+    src: url("fonts/PT_Sans-Web-Bold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "PT Sans";
+    src: url("fonts/PT_Sans-Web-Italic.ttf") format("truetype");
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+}
+
+:root {
+    --karera-blue: #007bff;
+    --karera-navy: #0d47a1;
+    --karera-gray: #6c757d;
+    --karera-bg: #f8f9fa;
+    --karera-white: #ffffff;
+    --bs-body-bg: var(--karera-bg);
+    --bs-body-font-family: "PT Sans", Arial, sans-serif;
+    --bs-body-font-size: 16px;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--karera-navy);
+    font-weight: 700;
+}
+
+h1 { font-size: 36px; }
+h2 { font-size: 24px; }
+h3 { font-size: 18px; }
+
+small,
+.small {
+    color: var(--karera-gray);
+    font-size: 12px;
+    font-style: italic;
+}
+
+.site-header {
+    background-color: var(--karera-white);
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.site-header .navbar {
+    --bs-navbar-padding-y: 1rem;
+    --bs-navbar-padding-x: calc(var(--bs-gutter-x) * .5);
+    --bs-navbar-brand-color: var(--karera-navy);
+    --bs-navbar-brand-hover-color: var(--karera-navy);
+    --bs-navbar-active-color: var(--karera-navy);
+    --bs-navbar-hover-color: var(--karera-navy);
+    --bs-navbar-color: var(--karera-gray);
+}
+
+.site-header .navbar-brand {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.site-header .nav-link {
+    border-radius: var(--bs-border-radius);
+    padding-inline: .75rem;
+}
+
+.site-header .nav-link.active {
+    background-color: var(--karera-bg);
+    font-weight: 700;
+}
+
+.btn-primary {
+    --bs-btn-color: var(--karera-white);
+    --bs-btn-bg: var(--karera-navy);
+    --bs-btn-border-color: var(--karera-navy);
+    --bs-btn-hover-bg: var(--karera-navy);
+    --bs-btn-hover-border-color: var(--karera-blue);
+    --bs-btn-active-bg: var(--karera-navy);
+    --bs-btn-active-border-color: var(--karera-blue);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--karera-navy);
+    --bs-btn-border-color: var(--karera-blue);
+    --bs-btn-hover-color: var(--karera-white);
+    --bs-btn-hover-bg: var(--karera-navy);
+    --bs-btn-hover-border-color: var(--karera-navy);
+}
+
+.site-header .btn[aria-current="page"] {
+    box-shadow: inset 0 0 0 2px var(--karera-bg);
+}
+
+.site-content {
+    padding-block: clamp(2rem, 6vw, 4.5rem);
+}
+
+.page-card {
+    background-color: var(--karera-white);
+    border: 1px solid var(--bs-border-color);
+    border-radius: 1rem;
+    padding: clamp(1.25rem, 4.5vw, 3.75rem);
+}
+
+.page-card p {
+    max-width: 62ch;
+}
+
+.skip-link {
+    position: absolute;
+    top: .5rem;
+    left: .5rem;
+    z-index: 1;
+    padding: .5rem .75rem;
+    background-color: var(--karera-white);
+    color: var(--karera-navy);
+}
+
+.auth-card {
+    max-width: 32rem;
+    margin-inline: auto;
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.auth-name {
+    max-inline-size: 15rem;
+    color: var(--karera-navy);
+    font-weight: 700;
+}
+
+.application-form {
+    max-width: 42rem;
+    margin-inline: auto;
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.application-status {
+    background-color: var(--karera-bg);
+    color: var(--karera-navy);
+    font-size: .9rem;
+}
+
+.admin-table {
+    --bs-table-bg: var(--karera-white);
+}
+
+.admin-table thead th {
+    background-color: var(--karera-bg);
+    color: var(--karera-navy);
+}
+
+.admin-program {
+    min-width: 11rem;
+    overflow-wrap: anywhere;
+}
+
+.admin-status-form {
+    min-width: 15rem;
+}
+
+.admin-table .application-status {
+    max-width: 100%;
+    white-space: normal;
+    text-align: left;
+}
+
+.application-review {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.contact-card {
+    max-width: 42rem;
+    margin-inline: auto;
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+}
